@@ -2,6 +2,8 @@ Homework - Show User Detail
 
 The goal of this homework assignment is to show a detail page for each user displayed in the table view that we have for users in the app currently.  This will be much like a detailed contact page in a contact manager application.
 
+You will be extending the [SimpleSecureWebsite ](https://github.com/staypufd/SimpleSecureWebsite) we did in class on Tuesday.
+
 To do so you need to add a instance variable for ID (an int) to the User class along with getters and setters for that id.
 
 You will need to add a ID column to the table that shows the users to show the users individual ID.
