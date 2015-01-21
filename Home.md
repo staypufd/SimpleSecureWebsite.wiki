@@ -4,4 +4,4 @@ Homework assignments are listed below. Notes on what to do for each one will be 
 
 
 Homework
-1. Add a Servlet and JSP to show a specific users individual information Show User Detail
+1. Add a Servlet and JSP to show a specific users individual information [Show User Detail](https://github.com/staypufd/SimpleSecureWebsite/wiki/Show-User-Detail)
