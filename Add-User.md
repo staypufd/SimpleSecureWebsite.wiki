@@ -10,5 +10,6 @@ You will need to do the following:
 * Have the AddUserServlet handle the doPost from the AddUser.jsp and get the data passed in form the parameters and then create a User instance.
 * Save the new user instance to the DBManager
 * Have the doPost method redirect to the listpeople page of the site.  (Note we went over redirects in class. If you don't remember, read about them in your book or online.
+* Use Bootstrap to style and format your JSP page to look good and provide useful help texts, etc.
 
  
